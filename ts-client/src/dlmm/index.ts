@@ -6658,21 +6658,21 @@ export class DLMM {
     const seederTokenX = getAssociatedTokenAddressSync(
       this.lbPair.tokenXMint,
       operator,
-      false,
+      true,
       this.tokenX.owner,
     );
 
     const seederTokenY = getAssociatedTokenAddressSync(
       this.lbPair.tokenYMint,
       operator,
-      false,
+      true,
       this.tokenY.owner,
     );
 
     const ownerTokenX = getAssociatedTokenAddressSync(
       this.lbPair.tokenXMint,
       owner,
-      false,
+      true,
       this.tokenX.owner,
     );
 
